@@ -1,2 +1,2 @@
 - Cランクストーリーの進捗は[こちら](https://github.com/Kasugano-Akane/python_practice/wiki/Paiza_C_rank)
-- 入門編の進捗は[こちら]
+- 入門編の進捗は[こちら](https://github.com/Kasugano-Akane/python_practice/wiki/Paiza_introductory_course)
