@@ -1,4 +1,4 @@
 Welcome to the python_practice wiki!
 
 ## Paiza
-- Paizaの進捗は[こちら](./Paiza/progress)
+- Paizaの進捗は[こちら](./progress)
